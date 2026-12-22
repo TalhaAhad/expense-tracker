@@ -1,0 +1,8 @@
+# Packages: npm install se dobara ban jate hain
+node_modules/
+
+# Secrets: kabhi GitHub par nahi jane chahiyein
+.env
+
+# Build ki banayi hui files
+dist/
